@@ -1,0 +1,15 @@
+{
+  "Fps": 12,
+  "MaxFps": 24,
+  "FpsStepPerFood": 0.18,
+  "AutoTurnChancePercent": 12,
+  "AutoTurnCooldownTicks": 5,
+  "CellSize": 18,
+  "PauseWhenFullscreenApp": true,
+  "BackgroundColorHex": "#0B1220",
+  "GridColorHex": "#111A2E",
+  "SnakeColorHex": "#2BC866",
+  "HeadColorHex": "#6CFF8D",
+  "FoodColorHex": "#FF7043",
+  "TextColorHex": "#D7E3FF"
+}
