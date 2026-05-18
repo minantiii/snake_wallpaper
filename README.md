@@ -1,6 +1,41 @@
 # Snake Wallpaper (Windows)
 
-Wallpaper animado de cobrinha para Windows, leve e sem depender de Lively Wallpaper ou qualquer app externo.
+Este é um projeto de um jogo da cobrinha (Snake) que funciona como um papel de parede interativo para Windows, leve e sem depender de Lively Wallpaper ou qualquer app externo.
+
+## Como Obter o Jogo
+
+Para baixar a versão executável do jogo, siga os passos abaixo:
+
+1.  Vá para a seção de [Releases](https://github.com/minantiii/snake_wallpaper/releases) deste repositório no GitHub.
+2.  Baixe o arquivo `.zip` da versão mais recente.
+3.  Extraia o conteúdo do arquivo `.zip` em uma pasta de sua escolha.
+4.  Execute `SnakeWallpaper.exe` para iniciar o jogo como papel de parede.
+
+## Como Compilar o Projeto (para Desenvolvedores)
+
+Se você deseja compilar o projeto a partir do código-fonte, siga estas instruções:
+
+1.  **Pré-requisitos**: Certifique-se de ter o [.NET SDK (Windows Desktop)](https://dotnet.microsoft.com/download/dotnet/current) instalado em sua máquina.
+2.  **Clonar o Repositório**:
+    ```bash
+    git clone https://github.com/minantiii/snake_wallpaper.git
+    cd snake_wallpaper
+    ```
+3.  **Restaurar Dependências**:
+    ```bash
+    dotnet restore
+    ```
+4.  **Compilar o Projeto**:
+    ```bash
+    dotnet build
+    ```
+5.  **Publicar (Gerar Executável)**:
+    ```bash
+    dotnet publish -c Release -r win-x64 --self-contained true -o publish/win-x64
+    ```
+    Isso criará a pasta `publish/win-x64` com o executável e todas as dependências necessárias.
+6.  **Executar**:
+    Vá para a pasta `publish/win-x64` e execute `SnakeWallpaper.exe`.
 
 ## Recursos
 
@@ -21,19 +56,6 @@ Wallpaper animado de cobrinha para Windows, leve e sem depender de Lively Wallpa
 
 No modo `MANUAL`, a cobrinha continua sob controle ate voce alternar de volta para `AUTO`.
 
-## Rodar localmente
-
-```powershell
-dotnet run --project src/SnakeWallpaper/SnakeWallpaper.csproj
-```
-
-## Build para distribuicao
-
-```powershell
-./scripts/build.ps1
-```
-
-Saida: `publish/win-x64/`
 
 ## Configuracao
 
