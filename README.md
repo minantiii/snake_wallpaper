@@ -1,6 +1,6 @@
 # Snake Wallpaper (Windows)
 
-Este é um projeto de um jogo da cobrinha (Snake) que funciona como um papel de parede interativo para Windows, leve e sem depender de Lively Wallpaper ou qualquer app externo.
+Este é um projeto de um wallpaper que funciona como jogo da cobrinha interativo para Windows, leve e sem depender de qualquer app externo.
 
 ## Como Obter o Jogo
 
@@ -9,7 +9,7 @@ Para baixar a versão executável do jogo, siga os passos abaixo:
 1.  Vá para a seção de [Releases](https://github.com/minantiii/snake_wallpaper/releases) deste repositório no GitHub.
 2.  Baixe o arquivo `.zip` da versão mais recente.
 3.  Extraia o conteúdo do arquivo `.zip` em uma pasta de sua escolha.
-4.  Execute `SnakeWallpaper.exe` para iniciar o jogo como papel de parede.
+4.  Execute `SnakeWallpaper.exe` para iniciar o "jogo" como papel de parede.
 
 ## Como Compilar o Projeto (para Desenvolvedores)
 
@@ -45,8 +45,6 @@ Se você deseja compilar o projeto a partir do código-fonte, siga estas instru�
 - Recorde salvo localmente mesmo apos reiniciar o PC
 - Aumento gradual de velocidade conforme come
 - Passagem pelas bordas (sem morte na parede)
-- Hotkeys globais
-- Icone na bandeja para pausar/sair
 
 ## Atalhos
 
